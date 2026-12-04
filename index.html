@@ -11,16 +11,15 @@
         <a class="logo" href="#home" aria-label="Aymane Tah home">AT.</a>
 
         <nav aria-label="Main navigation">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
 
-<a href="#contact">Contact</a>
-
-    <button class="theme-toggle" id="theme-toggle" type="button">
-        Dark mode
-    </button>
-</nav>
+            <button class="theme-toggle" id="theme-toggle" type="button">
+                Dark mode
+            </button>
+        </nav>
     </header>
 
     <main>
@@ -36,51 +35,77 @@
 
         <section class="section" id="about">
             <h2>About me</h2>
-<p>
-    I’m a computer programming student at Collège La Cité in Ottawa.
-    Through my coursework, I’ve worked with C# and SQL Server.
-    In my personal projects, I use HTML, CSS, and JavaScript to build
-    interactive websites and get more practice with front-end development.
-</p>
+            <p>
+                I’m a computer programming student at Collège La Cité in Ottawa.
+                Through my coursework, I’ve worked with C# and SQL Server.
+                In my personal projects, I use HTML, CSS, and JavaScript to build
+                interactive websites and get more practice with front-end development.
+            </p>
+            <p>
+                I built MotionLab to explore CSS animations. It lets you adjust
+                how an animation moves, see the changes live, and copy the CSS
+                for your own project. I’m using this portfolio to share what I
+                build and show how my skills develop with each project.
+            </p>
+        </section>
 
-<p>
-    I built MotionLab to explore CSS animations. It lets you adjust
-    how an animation moves, see the changes live, and copy the CSS
-    for your own project. I’m using this portfolio to share what I
-    build and show how my skills develop with each project.
-</p>        </section>
+        <section class="section" id="skills">
+            <h2>Technical skills</h2>
+            <ul>
+                <li>HTML, CSS, and JavaScript</li>
+                <li>Python, pandas, and Matplotlib</li>
+                <li>C#</li>
+                <li>SQL Server</li>
+                <li>Git and GitHub</li>
+            </ul>
+        </section>
 
         <section class="section" id="projects">
-            <section class="section" id="skills">
-    <h2>Technical skills</h2>
-    <ul>
-        <li>HTML, CSS, and JavaScript</li>
-        <li>C#</li>
-        <li>SQL Server</li>
-        <li>Git and GitHub</li>
-    </ul>
-</section>
-            <h2>Featured project</h2>
+            <h2>Featured projects</h2>
+
             <article class="project-card">
                 <h3>MotionLab</h3>
-<img class="project-image" src="images/screenshots/homepage.jpg" alt="MotionLab homepage">                <p>
+                <img
+                    class="project-image"
+                    src="images/screenshots/homepage.jpg"
+                    alt="MotionLab homepage"
+                >
+                <p>
                     An interactive CSS animation playground where you can
                     customize an animation, preview it live, and copy the
                     generated CSS.
                 </p>
-                <p class="eyebrow">HTML · CSS · JavaScript</p> 
+                <p class="eyebrow">HTML · CSS · JavaScript</p>
                 <a class="button" href="https://github.com/Aymane-hub5/MotionLab">
-    View on GitHub
-</a>
+                    View on GitHub
+                </a>
+            </article>
+
+            <article class="project-card">
+                <h3>Amazon Bestselling Books Analysis</h3>
+                <img
+                    class="project-image"
+                    src="images/screenshots/genre-trends.png"
+                    alt="Line chart comparing fiction and nonfiction entries in Amazon’s annual top 50 from 2009 to 2019"
+                >
+                <p>
+                    I used Python to compare fiction and nonfiction entries
+                    in Amazon’s annual top 50 bestselling books from 2009 to
+                    2019. Nonfiction led in 10 of the 11 years.
+                </p>
+                <p class="eyebrow">Python · pandas · Matplotlib</p>
+                <a class="button" href="https://github.com/Aymane-hub5/amazon-books-analysis">
+                    View on GitHub
+                </a>
             </article>
         </section>
-<section class="section" id="contact">
-    <h2>Contact</h2>
-    <a class="button" href="https://github.com/Aymane-hub5">
-        Find me on GitHub
-    </a>
-</section>
 
+        <section class="section" id="contact">
+            <h2>Contact</h2>
+            <a class="button" href="https://github.com/Aymane-hub5">
+                Find me on GitHub
+            </a>
+        </section>
     </main>
 
     <script src="script.js" defer></script>
