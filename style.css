@@ -1,0 +1,162 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #ffffff;
+    color: #102a22;
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+}
+
+.site-header,
+main {
+    width: min(100% - 2rem, 68rem);
+    margin-inline: auto;
+}
+
+.site-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 1.25rem;
+    border-bottom: 1px solid #dcebe5;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+nav a,
+.logo {
+    color: inherit;
+    text-decoration: none;
+}
+
+.logo,
+.eyebrow {
+    color: #047857;
+    font-weight: 700;
+}
+
+.logo {
+    font-size: 1.5rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    padding-block: clamp(3rem, 9vw, 7rem);
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    line-height: 1.1;
+    letter-spacing: -0.05em;
+}
+
+.intro,
+.project-card p {
+    max-width: 55ch;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 0.75rem;
+    padding: 0.75rem 1.1rem;
+    border-radius: 0.5rem;
+    background: #047857;
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.button:hover {
+    background: #065f46;
+}
+
+.section {
+    margin-bottom: 3rem;
+}
+
+.project-card {
+    padding: 1.5rem;
+    border: 1px solid #cce8dc;
+    border-radius: 1rem;
+    background: #f1faf6;
+}
+
+.project-card h3 {
+    margin-top: 0;
+}
+
+nav {
+    align-items: center;
+}
+
+.theme-toggle {
+    padding: 0.4rem 0.75rem;
+    border: 1px solid currentColor;
+    border-radius: 0.5rem;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+}
+
+html[data-theme="dark"] body {
+    background: #0d1915;
+    color: #edf8f3;
+}
+
+html[data-theme="dark"] .site-header {
+    border-color: #2d483e;
+}
+
+html[data-theme="dark"] .logo,
+html[data-theme="dark"] .eyebrow {
+    color: #6ee7b7;
+}
+
+html[data-theme="dark"] .project-card {
+    background: #152b23;
+    border-color: #2d483e;
+}
+
+.project-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.75rem;
+}
+
+#skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 0;
+    list-style: none;
+}
+
+#skills li {
+    padding: 0.4rem 0.85rem;
+    border: 1px solid #047857;
+    border-radius: 999px;
+}
